@@ -1,0 +1,20 @@
+# depslib dependency file v1.0
+1766233573 source:d:\cpp\codeblackslearning\bankingapp\main.cpp
+	<iostream>
+	"Account.h"
+	"Savings.h"
+
+1766230202 d:\cpp\codeblackslearning\bankingapp\include\account.h
+	<iostream>
+
+1766230852 source:d:\cpp\codeblackslearning\bankingapp\src\account.cpp
+	"Account.h"
+	<iostream>
+
+1766233698 source:d:\cpp\codeblackslearning\bankingapp\src\savings.cpp
+	"Savings.h"
+
+1766233641 d:\cpp\codeblackslearning\bankingapp\include\savings.h
+	<Account.h>
+	<iostream>
+
